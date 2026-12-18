@@ -1,0 +1,92 @@
+{
+  "requests": [
+    {
+      "observer": "Ana Ribeiro",
+      "target": "M42 Orion Nebula",
+      "telescope": "Cassegrain 40cm",
+      "start": "20:00",
+      "end": "22:00",
+      "priority": 5
+    },
+    {
+      "observer": "Bruno Costa",
+      "target": "Jupiter",
+      "telescope": "Cassegrain 40cm",
+      "start": "21:30",
+      "end": "23:00",
+      "priority": 3
+    },
+    {
+      "observer": "Carla Nunes",
+      "target": "Saturn",
+      "telescope": "Cassegrain 40cm",
+      "start": "22:00",
+      "end": "23:30",
+      "priority": 4
+    },
+    {
+      "observer": "Diego Melo",
+      "target": "Omega Centauri",
+      "telescope": "Dobsonian 30cm",
+      "start": "23:30",
+      "end": "01:30",
+      "priority": 5
+    },
+    {
+      "observer": "Elisa Prado",
+      "target": "Eta Carinae",
+      "telescope": "Dobsonian 30cm",
+      "start": "01:30",
+      "end": "03:00",
+      "priority": 3
+    },
+    {
+      "observer": "Fabio Reis",
+      "target": "Moon craters",
+      "telescope": "Refractor 15cm",
+      "start": "18:30",
+      "end": "19:30",
+      "priority": 2
+    },
+    {
+      "observer": "Gabi Lopes",
+      "target": "Double Cluster",
+      "telescope": "Refractor 15cm",
+      "start": "19:00",
+      "end": "20:30",
+      "priority": 4
+    },
+    {
+      "observer": "Hugo Vaz",
+      "target": "Andromeda Galaxy",
+      "telescope": "Cassegrain 40cm",
+      "start": "23:30",
+      "end": "02:00",
+      "priority": 4
+    },
+    {
+      "observer": "Ines Duarte",
+      "target": "Pleiades",
+      "telescope": "Refractor 15cm",
+      "start": "21:00",
+      "end": "22:30",
+      "priority": 3
+    },
+    {
+      "observer": "Joao Serra",
+      "target": "Venus before dawn",
+      "telescope": "Dobsonian 30cm",
+      "start": "05:00",
+      "end": "06:00",
+      "priority": 2
+    },
+    {
+      "observer": "Karen Luz",
+      "target": "Sunset planets",
+      "telescope": "Refractor 15cm",
+      "start": "17:00",
+      "end": "18:30",
+      "priority": 5
+    }
+  ]
+}
